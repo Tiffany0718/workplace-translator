@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f7f5ef;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: theme('fontFamily.sans');
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+select,
+textarea,
+input {
+  font: inherit;
+}
+
+.control {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid theme('colors.line');
+  background: #fbfaf7;
+  padding: 0.75rem 0.875rem;
+  color: theme('colors.ink');
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.control:focus {
+  border-color: theme('colors.fern');
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(47, 111, 94, 0.12);
+}
+
+.control::placeholder {
+  color: #9a9388;
+}
